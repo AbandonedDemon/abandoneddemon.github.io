@@ -1,4 +1,5 @@
 ---
+import ThemeSelect from './ThemeSelect.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const home = `${base}/`;
 
@@ -16,6 +17,7 @@ const isGuides = path.includes('/gfx-guides');
       <a href={`${base}/works`} class:list={['nav-link', { active: isWork }]}>Works</a>
       <a href={`${base}/gfx-guides`} class:list={['nav-link', { active: isGuides }]}>GFX Guides</a>
     </div>
+    <ThemeSelect />
   </div>
 </nav>
 
@@ -28,11 +30,13 @@ const isGuides = path.includes('/gfx-guides');
     max-width: 980px;
     margin: 0 auto;
     padding: 0 28px;
-    height: 38px;
+    min-height: 56px;
+    padding-block: 6px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+    flex-wrap: wrap;
   }
   .brand {
     font-family: var(--mono);
@@ -48,6 +52,8 @@ const isGuides = path.includes('/gfx-guides');
   .nav-links {
     display: flex;
     gap: 22px;
+    margin-left: auto;
+    align-items: center;
   }
   .nav-link {
     font-family: var(--mono);
@@ -63,5 +69,10 @@ const isGuides = path.includes('/gfx-guides');
   }
   .nav-link.active {
     color: var(--ink);
+  }
+  @media (max-width: 600px) {
+    .site-nav-inner { gap: 4px 12px; }
+    .nav-links { gap: 14px; }
+    .nav-link { letter-spacing: 0.08em; padding-block: 12px; }
   }
 </style>

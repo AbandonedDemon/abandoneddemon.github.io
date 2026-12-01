@@ -16,7 +16,7 @@
     overflow: visible;
   }
   .lightbox::backdrop {
-    background: rgba(8, 6, 5, 0.92);
+    background: var(--lightbox-backdrop);
     backdrop-filter: blur(4px);
   }
   .lightbox-img {
@@ -25,15 +25,15 @@
     max-height: 95vh;
     object-fit: contain;
     cursor: zoom-out;
-    border: 1px solid var(--rule);
+    border: 1px solid var(--image-border);
   }
   .lightbox-close {
     position: fixed;
     top: 20px;
     right: 20px;
-    background: rgba(12, 10, 9, 0.85);
-    border: 1px solid var(--rule);
-    color: var(--ink);
+    background: var(--image-surface);
+    border: 1px solid var(--image-border);
+    color: var(--image-ink);
     font-family: var(--mono);
     font-size: 11px;
     letter-spacing: 0.18em;
@@ -43,8 +43,8 @@
     backdrop-filter: blur(4px);
   }
   .lightbox-close:hover {
-    color: var(--rose);
-    border-color: var(--rose);
+    color: var(--image-accent);
+    border-color: var(--image-accent);
   }
 </style>
 
