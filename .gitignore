@@ -32,3 +32,10 @@ AGENTS.md
 
 # superpowers brainstorm session files
 .superpowers/
+
+# local Impeccable installation and hooks
+/.impeccable/
+/.codex/hooks.json
+/.github/skills/impeccable/
+/.github/agents/impeccable-*.agent.md
+/.github/hooks/impeccable.json
